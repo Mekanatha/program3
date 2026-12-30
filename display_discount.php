@@ -20,7 +20,7 @@
     } else if ($discount_percent <= 0) {
         $error_message = 'Discount percent must be greater than 0.';
     }
-    
+   
     // if an error message exists, go to the index page
     if ($error_message != '') {
         include('index.php');
